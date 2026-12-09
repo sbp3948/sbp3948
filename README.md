@@ -5,7 +5,7 @@
 I'm interested in understanding complex domains and turning requirements into reliable and maintainable software.  
 My main interests are backend development, software architecture, and building systems that solve real-world problems.
 
-## Experience
+## 💼 Experience
 
 ### Toss Bank — Server Developer Intern
 **Loan MSA Conversion Team · Aug 2024 – Feb 2025**
@@ -23,16 +23,16 @@ My main interests are backend development, software architecture, and building s
 - Worked on counterfactual generation and action generalization in world models
 - Reproduced and experimented with existing research implementations
 
-## Tech
+## 🛠️ Tech
 
 - **Languages:** `Kotlin` `Python` `TypeScript` `C` `SQL` `JavaScript`
 - **Frameworks:** `Spring Boot` `NestJS` `React Native`
 - **Architecture:** `MSA` `Hexagonal Architecture`
 
-## Links
+## 🔗 Links
 
 - [Portfolio]()
-- [LinkedIn](https://www.linkedin.com/in/sungbin-park-939323235/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3BdA0hu2O%2FTtaxHn%2BvetTvbw%3D%3D)
+- [LinkedIn](https://www.linkedin.com/in/sungbin-park-939323235/)
 
 <!--
 **sbp3948/sbp3948** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
