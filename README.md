@@ -26,7 +26,7 @@ My main interests are backend development, software architecture, and building s
 ## 🛠️ Tech
 
 - **Languages:** `Kotlin` `Python` `TypeScript` `C` `SQL` `JavaScript`
-- **Frameworks:** `Spring Boot` `NestJS` `React Native`
+- **Frameworks:** `Spring` `NestJS` `React Native`
 - **Architecture:** `MSA` `Hexagonal Architecture`
 
 ## 🔗 Links
